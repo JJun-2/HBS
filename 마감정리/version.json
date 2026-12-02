@@ -1,10 +1,19 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "date": "2026-12-02",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.12.0",
+      "date": "2026-12-02",
+      "notes": [
+        "자료 보관함 중복 정리·날짜 앞 정렬",
+        "보고서 엑셀(대시보드 시트)·PDF 새 디자인",
+        "저장소 마감정리 폴더 정리, 최신 버전이 릴리스 맨 위"
+      ]
+    },
     {
       "version": "1.11.0",
       "date": "2026-12-02",
