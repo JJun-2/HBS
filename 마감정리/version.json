@@ -1,0 +1,18 @@
+{
+  "program": "한부솔루션 마감 정리",
+  "folder": "마감정리",
+  "version": "1.11.0",
+  "date": "2026-12-02",
+  "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
+  "history": [
+    {
+      "version": "1.11.0",
+      "date": "2026-12-02",
+      "notes": [
+        "이름 변경(한부솔루션 마감 정리)",
+        "대시보드 보강·보고서 한 장 그림",
+        "견적서 LOT 칸 안 잘리게, #REF! 정리"
+      ]
+    }
+  ]
+}
