@@ -1,10 +1,18 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.12.0",
-  "date": "2026-12-02",
+  "version": "1.13.0",
+  "date": "2026-12-03",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.13.0",
+      "date": "2026-12-03",
+      "notes": [
+        "인수증 편집 기능(안내문 글자색·크기, 품목명, 작성일, 직인)",
+        "인수증 모양을 실제 양식에 맞춤"
+      ]
+    },
     {
       "version": "1.12.0",
       "date": "2026-12-02",
