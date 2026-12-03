@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.13.6",
+  "version": "1.14.0",
   "date": "2026-12-03",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.14.0",
+      "date": "2026-12-03",
+      "notes": [
+        "백업 삭제·폴더 열기·같은 이름 출고 자료 덮어쓰기·시작 시 업데이트 먼저 확인·사용법 최신화"
+      ]
+    },
     {
       "version": "1.13.6",
       "date": "2026-12-03",
