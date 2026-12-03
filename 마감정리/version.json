@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.14.1",
+  "version": "1.14.2",
   "date": "2026-12-03",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.14.2",
+      "date": "2026-12-03",
+      "notes": [
+        "견적서 만들기 창: 날짜 칸을 바로 눌러도 기간 선택으로 자동 전환"
+      ]
+    },
     {
       "version": "1.14.1",
       "date": "2026-12-03",
