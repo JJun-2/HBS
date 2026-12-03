@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.13.3",
+  "version": "1.13.4",
   "date": "2026-12-03",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.13.4",
+      "date": "2026-12-03",
+      "notes": [
+        "기본 직인을 회사 실제 도장 그림으로 교체(명세표 사진과 같은 위치·크기)"
+      ]
+    },
     {
       "version": "1.13.3",
       "date": "2026-12-03",
