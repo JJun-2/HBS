@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.13.5",
+  "version": "1.13.6",
   "date": "2026-12-03",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.13.6",
+      "date": "2026-12-03",
+      "notes": [
+        "규격 누락 경고(반복 안 뜸) · 아이템/품명 표기 정리"
+      ]
+    },
     {
       "version": "1.13.5",
       "date": "2026-12-03",
