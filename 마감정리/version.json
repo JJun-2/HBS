@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.13.2",
+  "version": "1.13.3",
   "date": "2026-12-03",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.13.3",
+      "date": "2026-12-03",
+      "notes": [
+        "직인 기본 표시(명세표·인수증)·직인 파일 지정 기능·인수증 상단 안내 기본 양식 변경"
+      ]
+    },
     {
       "version": "1.13.2",
       "date": "2026-12-03",
