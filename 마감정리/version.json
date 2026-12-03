@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.13.1",
+  "version": "1.13.2",
   "date": "2026-12-03",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.13.2",
+      "date": "2026-12-03",
+      "notes": [
+        "거래명세표(공급자용·공급받는자용)를 인수증과 같은 표 양식으로: 품목명에 규격·미터, KG, TOTAL kg·M"
+      ]
+    },
     {
       "version": "1.13.1",
       "date": "2026-12-03",
