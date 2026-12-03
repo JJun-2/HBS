@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.13.4",
+  "version": "1.13.5",
   "date": "2026-12-03",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.13.5",
+      "date": "2026-12-03",
+      "notes": [
+        "예전 저장 기초 데이터 자동 보충(장폭·단중 누락 해결)"
+      ]
+    },
     {
       "version": "1.13.4",
       "date": "2026-12-03",
