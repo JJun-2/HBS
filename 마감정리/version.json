@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.16.0",
+  "version": "1.17.0",
   "date": "2026-12-04",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.17.0",
+      "date": "2026-12-04",
+      "notes": [
+        "견적서 LOT 표를 출고 차량(배차 차수) 단위로 구분, 예전 자동 견적서 자동 정리, 한 차 롤 수 표시"
+      ]
+    },
     {
       "version": "1.16.0",
       "date": "2026-12-04",
