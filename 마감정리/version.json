@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.18.0",
+  "version": "1.19.0",
   "date": "2026-12-04",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.19.0",
+      "date": "2026-12-04",
+      "notes": [
+        "확인할 값 알림(빨간 삼각형·요약 버튼·확인함) 추가: 중량 이상·LOT 중복·합계 불일치·단가"
+      ]
+    },
     {
       "version": "1.18.0",
       "date": "2026-12-04",
