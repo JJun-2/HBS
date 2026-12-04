@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.17.0",
+  "version": "1.18.0",
   "date": "2026-12-04",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.18.0",
+      "date": "2026-12-04",
+      "notes": [
+        "편집 화면에도 차 단위 구분(화면 전용)·우클릭 서식·하단 내보내기 추가"
+      ]
+    },
     {
       "version": "1.17.0",
       "date": "2026-12-04",
