@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.20.0",
+  "version": "1.21.0",
   "date": "2026-12-04",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.21.0",
+      "date": "2026-12-04",
+      "notes": [
+        "새 출고 자료를 올리면 그 달 1일부터 전체 견적서를 작성합니다. 견적서 LOT 작성·편집 화면에서 견적 기간(달/시작일~종료일)을 바로 고를 수 있습니다."
+      ]
+    },
     {
       "version": "1.20.0",
       "date": "2026-12-04",
