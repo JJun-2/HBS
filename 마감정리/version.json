@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.15.2",
+  "version": "1.15.3",
   "date": "2026-12-04",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.15.3",
+      "date": "2026-12-04",
+      "notes": [
+        "견적서 LOT 표: 같은 출고분끼리 테두리로 묶어 표시"
+      ]
+    },
     {
       "version": "1.15.2",
       "date": "2026-12-04",
