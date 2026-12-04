@@ -1,12 +1,17 @@
 # 한부솔루션 마감 정리
 
-**최신 버전 Ver 1.14.2** (2026-12-03)
+**최신 버전 Ver 1.15.0** (2026-12-04)
 
 ⬇️ **[LotQuote_Setup.zip 내려받기](https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip)** — 압축을 풀고 `LotQuote.exe` 를 실행합니다(설치 없음). 이후에는 켤 때마다 새 버전이 자동으로 적용됩니다.
+
+⬇️ **[거래명세표 전용 LotStatement_Setup.zip 내려받기](https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotStatement_Setup.zip)** — 압축을 풀고 `LotStatement.exe` 를 실행합니다. 출고 자료를 넣고 거래명세표·인수증만 뽑는 화면입니다(자동 업데이트 동일).
 
 (주)한부솔루션 JNTG 출고 마감정리 · 견적서(LOT) · 거래명세표 · 인수증 · 대시보드 프로그램입니다.
 
 ## 변경 이력 (최신 순)
+
+### Ver 1.15.0 — 2026-12-04
+- 거래명세표 전용판 추가(LotStatement_Setup.zip) · 설치 링크 2종
 
 ### Ver 1.14.2 — 2026-12-03
 - 견적서 만들기 창: 날짜 칸을 바로 눌러도 기간 선택으로 자동 전환
