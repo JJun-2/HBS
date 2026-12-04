@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.15.3",
+  "version": "1.16.0",
   "date": "2026-12-04",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.16.0",
+      "date": "2026-12-04",
+      "notes": [
+        "견적서 LOT 표: 점선·실선 구분, 글자 직접 수정, 우클릭 서식 메뉴(엑셀 내보내기에 반영)"
+      ]
+    },
     {
       "version": "1.15.3",
       "date": "2026-12-04",
