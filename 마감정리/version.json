@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.15.1",
+  "version": "1.15.2",
   "date": "2026-12-04",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.15.2",
+      "date": "2026-12-04",
+      "notes": [
+        "견적서 LOT 표 '차수' 열 · 자동 견적서를 차수별 줄로, 출고 자료 순서대로"
+      ]
+    },
     {
       "version": "1.15.1",
       "date": "2026-12-04",
