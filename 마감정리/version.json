@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.19.0",
+  "version": "1.20.0",
   "date": "2026-12-04",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.20.0",
+      "date": "2026-12-04",
+      "notes": [
+        "자동 작성 견적서의 서식·틀 고정·필터·인쇄 설정을 원본 견적서와 동일하게"
+      ]
+    },
     {
       "version": "1.19.0",
       "date": "2026-12-04",
