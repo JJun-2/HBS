@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.21.0",
+  "version": "1.21.1",
   "date": "2026-12-04",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.21.1",
+      "date": "2026-12-04",
+      "notes": [
+        "최대화·창 모드에서 화면 아래가 잘리던 문제를 고쳤습니다. 다른 달 원본을 양식으로 만든 견적서의 시트 이름도 그 달로 맞춥니다."
+      ]
+    },
     {
       "version": "1.21.0",
       "date": "2026-12-04",
