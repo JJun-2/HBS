@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.21.1",
-  "date": "2026-12-04",
+  "version": "1.21.2",
+  "date": "2026-12-09",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.21.2",
+      "date": "2026-12-09",
+      "notes": [
+        "거래명세표·인수증 위쪽의 공급자·공급받는자 표를 기존 엑셀 양식처럼 붙였습니다."
+      ]
+    },
     {
       "version": "1.21.1",
       "date": "2026-12-04",
