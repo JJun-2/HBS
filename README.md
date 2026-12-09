@@ -2,7 +2,7 @@
 
 | 프로그램 | 받기 / 열기 |
 |---|---|
-| **한부솔루션 마감 정리** Ver 1.21.2 (윈도우 · 견적서 LOT·거래명세표·인수증·대시보드) | ⬇️ **[전체 프로그램](https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip)** · ⬇️ **[거래명세표 전용](https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotStatement_Setup.zip)** |<!--lotq-->
+| **한부솔루션 마감 정리** Ver 1.22.0 (윈도우 · 견적서 LOT·거래명세표·인수증·대시보드) | ⬇️ **[전체 프로그램](https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip)** · ⬇️ **[거래명세표 전용](https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotStatement_Setup.zip)** |<!--lotq-->
 | **전수검사 데이터 분석 프로그램** (윈도우, 인터넷 없이 사용) | ⬇️ **[HBS_Inspection_setup.zip 내려받기](https://github.com/JJun-2/HBS/raw/main/전수검사분석/release/HBS_Inspection_setup.zip)** |
 | **샘플 데이터 분석 프로그램** (브라우저에서 바로 사용) | 🔗 **[프로그램 열기](https://jjun-2.github.io/Sample-Report/)** |
 
@@ -16,7 +16,7 @@
 
 | 폴더 | 내용 |
 |---|---|
-| [`마감정리/`](마감정리/) | 한부솔루션 마감 정리 — 출고 마감정리, 견적서 LOT, 거래명세표·인수증, 대시보드 (최신 Ver 1.21.2) |<!--lotq-dir-->
+| [`마감정리/`](마감정리/) | 한부솔루션 마감 정리 — 출고 마감정리, 견적서 LOT, 거래명세표·인수증, 대시보드 (최신 Ver 1.22.0) |<!--lotq-dir-->
 | [`전수검사분석/`](전수검사분석/) | 전수검사 데이터 분석 프로그램 — 실행 파일, 화면, 소스, 배포 도구 |
 | [`샘플데이터분석/`](샘플데이터분석/) | 샘플 데이터 분석 프로그램 (구 OxyFelt 조건 셋업 보고서) |
 
