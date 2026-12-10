@@ -1,0 +1,12 @@
+# 열쇠·개인 설정 (실수로 올리지 않게)
+*.pem
+*.pfx
+*.key
+*.snk
+.env
+# 작업 찌꺼기
+*.log
+*.bak
+.vs/
+.DS_Store
+Thumbs.db

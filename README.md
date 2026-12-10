@@ -24,3 +24,8 @@
 맨 위의 `version.json` 은 전수검사분석 v1.3.0 이하 버전이 새 폴더를 찾아가도록 남겨 둔 파일이니 지우지 마세요.
 
 Made By J
+
+
+## 라이선스
+
+Copyright (c) 2026 JJun-2. All rights reserved. 배포·자동 업데이트를 위해 공개되어 있으며, 허락 없는 복사·수정·재배포는 금지입니다. 자세한 내용은 [LICENSE](LICENSE) 를 보세요.
