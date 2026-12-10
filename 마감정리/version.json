@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.22.0",
-  "date": "2026-12-09",
+  "version": "1.23.0",
+  "date": "2026-12-10",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.23.0",
+      "date": "2026-12-10",
+      "notes": [
+        "거래명세표·인수증: 당착/익착에 맞춰 작성일자는 도착일, 괄호 안은 출발일로 적고, 오른쪽 위에 익착·왕복을 표시합니다."
+      ]
+    },
     {
       "version": "1.22.0",
       "date": "2026-12-09",
