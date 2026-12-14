@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.23.0",
-  "date": "2026-12-10",
+  "version": "1.24.0",
+  "date": "2026-12-14",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.24.0",
+      "date": "2026-12-14",
+      "notes": [
+        "[배포하기] 한 번으로 배포(파일 선택 없음), 전체판·거래명세표 전용판 설치 파일 함께 배포, 공유폴더 오류 정리"
+      ]
+    },
     {
       "version": "1.23.0",
       "date": "2026-12-10",
