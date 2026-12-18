@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.25.0",
+  "version": "1.25.1",
   "date": "2026-12-18",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.25.1",
+      "date": "2026-12-18",
+      "notes": [
+        "거래명세표·인수증 작성일자를 작성한 날(오늘)로 표시, 출발일은 괄호 안에 표시"
+      ]
+    },
     {
       "version": "1.25.0",
       "date": "2026-12-18",
