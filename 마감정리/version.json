@@ -1,10 +1,17 @@
 {
   "program": "한부솔루션 마감 정리",
   "folder": "마감정리",
-  "version": "1.24.0",
-  "date": "2026-12-14",
+  "version": "1.25.0",
+  "date": "2026-12-18",
   "download": "https://github.com/JJun-2/HBS/releases/download/lotquote-update/LotQuote_Setup.zip",
   "history": [
+    {
+      "version": "1.25.0",
+      "date": "2026-12-18",
+      "notes": [
+        "출고 목록 차수 칸 글자 잘림 수정, 대시보드·자료 불러오기 속도 개선"
+      ]
+    },
     {
       "version": "1.24.0",
       "date": "2026-12-14",
